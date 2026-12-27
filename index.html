@@ -44,10 +44,60 @@ footer{border-top:1px solid var(--light);padding:26px 0 46px;font-size:14px}
 @media(max-width:940px){.hero{gap:5%;padding:50px 0}.bio{font-size:16px}.actions,nav{gap:14px}.section{grid-template-columns:1fr 2.45fr}.actions .primary{padding:11px 13px}.role{font-size:16px}}
 @media(max-width:760px){.hero,.section{display:block}.hero{padding:38px 0 32px}header{padding:16px 0;gap:14px}.logo{font-size:17px}nav{font-size:13px;flex-wrap:wrap;gap:14px}.hero .kicker{font-size:11px}.bio{margin:16px 0 22px}h1{font-size:clamp(37px,10vw,58px);margin:13px 0}h1:lang(ko){gap:16px}h1 small{font-size:.48em}figure{margin-top:36px;max-width:500px}figure strong{font-size:40px}.actions{font-size:14px;gap:15px}h2{font-size:30px;margin-bottom:24px}.section{padding:26px 0 32px}article p{font-size:15px}.paper{grid-template-columns:41px 1fr}.foot{display:block}.foot .links{margin-top:11px}}
 @media(max-width:610px){header{position:relative;display:block}.lang{position:absolute;right:0;top:16px}nav{margin-top:15px;gap:20px}h3{font-size:18px}.links{font-size:14px}}
-@media print{nav,.primary{display:none}.hero{padding:14px 0}.section{padding:15px 0}article,figure{break-inside:avoid}}</style></head>
-<body>
+@media print{nav,.primary{display:none}.hero{padding:14px 0}.section{padding:15px 0}article,figure{break-inside:avoid}}</style><!-- books-style -->
+<style>
+.books{border-top:1px solid var(--light);padding:42px 0 38px;scroll-margin-top:14px}
+.b-top{display:flex;align-items:end;gap:16px;justify-content:space-between;flex-wrap:wrap}
+.b-nav{display:flex;gap:9px 21px;align-items:center;flex-wrap:wrap;font-size:14px}
+.b-nav a{color:var(--jade);font-weight:600;text-decoration:none}
+.books a:hover{text-decoration:underline}
+.books h2{margin:0}
+.b-label{color:var(--muted);font-size:14px;line-height:1.5;margin:12px 0 0}
+.b-intro{display:flex;gap:16px;align-items:center;justify-content:space-between;padding-top:24px}
+.b-intro h3{font-size:18px}
+.b-intro .b-label{margin:0}
+.b-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px;margin-top:19px}
+.b-item{display:flex;flex-direction:column;scroll-margin-top:18px}
+.b-art{display:flex;align-items:center;justify-content:center;background:var(--sand);border-radius:4px;min-width:0;padding:23px 10px}
+.b-item:nth-child(2) .b-art{background:#f3eee4}
+.b-item:nth-child(3) .b-art{background:#e8eff3}
+.b-item:nth-child(4) .b-art{background:#eeeaf0}
+.b-art img{height:clamp(166px,17vw,238px);width:auto;display:block;max-width:100%;object-fit:contain;box-shadow:0 2px 4px #092d3640,3px 8px 14px -4px #092d364d}
+.b-item h3{font-size:19px;line-height:1.35;letter-spacing:-.018em;margin:16px 0 7px;text-wrap:pretty}
+.b-note{color:var(--muted);font-size:13px;line-height:1.52}
+.b-copy{font-size:15px;line-height:1.62;color:var(--text);margin:8px 0 13px;text-wrap:pretty}
+.b-refs{display:flex;flex-wrap:wrap;gap:5px 14px;margin-top:auto;font-size:14px}
+.b-refs a{font-weight:600;text-decoration:underline;text-decoration-color:#a2c4bd;text-underline-offset:4px}
+.b-refs a:hover{text-decoration-color:currentColor}
+.b-index{font-size:12px;font-variant-numeric:tabular-nums;color:var(--muted);margin-top:12px}
+.b-index summary{cursor:pointer;width:fit-content;padding:2px 0}
+.b-index summary:focus-visible{outline:2px solid var(--jade)}
+.b-line{border-top:1px solid var(--light);display:grid;grid-template-columns:26% minmax(0,1fr);gap:6%;scroll-margin-top:16px;padding:30px 0 6px;margin-top:29px}
+.b-line h3{font-weight:600;font-size:21px;text-wrap:balance}
+.b-line h4{margin:0;font-size:18px;line-height:1.42;text-wrap:pretty}
+.b-line h4 a{text-decoration:none}
+.b-line h4 a:hover{text-decoration:underline}
+.b-line .b-note{margin:5px 0 0;font-size:14px}
+.b-line .b-copy{margin:5px 0 0}
+.b-line .b-entry+.b-entry{margin-top:20px;padding-top:20px;border-top:1px solid var(--light)}
+.b-line .b-entry{scroll-margin-top:16px}
+.b-isbn{white-space:nowrap;font-variant-numeric:tabular-nums}
+.b-foot{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;font-size:14px;border-top:1px solid var(--light);padding-top:20px;margin-top:30px}
+.b-foot a{font-weight:600;text-decoration:none}
+@media(max-width:1010px){.b-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:33px 25px}.b-art img{height:227px}.b-line{grid-template-columns:1fr 2.45fr}}
+@media(max-width:760px){.b-line{display:block}.b-line>div:first-child{margin-bottom:19px}.b-art img{height:clamp(165px,31vw,222px)}.b-label{font-size:13px}.b-grid{gap:30px 20px}.books{padding-top:28px}.b-item h3{font-size:18px}.b-nav{gap:9px 16px}.b-intro{padding-top:22px}.b-line h4{font-size:17px}.b-line h3{font-size:19px}.b-line .b-label{margin-top:6px}.b-line .b-note{font-size:13px}}
+@media(max-width:540px){.b-grid{grid-template-columns:1fr;gap:22px}.b-item{display:grid;grid-template-columns:minmax(80px,30%) minmax(0,1fr);gap:0 14px;align-content:start}.b-item+.b-item{border-top:1px solid var(--light);padding-top:22px}.b-art{grid-column:1;grid-row:1/6;align-self:start;padding:0;background:transparent!important}.b-art img{width:100%;height:auto;box-shadow:1px 4px 10px -3px #092d365e}.b-item h3,.b-item .b-copy,.b-item .b-note,.b-item .b-refs,.b-item .b-index{grid-column:2}.b-item h3{margin:0 0 5px}.b-copy{font-size:14px;margin:6px 0 10px}.b-refs{font-size:13px;gap:7px 12px}.b-index{margin-top:9px}.b-top{gap:9px}.b-nav{font-size:13px}.b-intro{display:block}.b-intro .b-label{margin-top:3px}.b-item .b-note{font-size:12px}.b-line .b-entry+.b-entry{padding-top:16px;margin-top:16px}nav{gap:9px 16px}}
+@media(max-width:389px){nav{gap:8px 11px;font-size:12px}.b-item{grid-template-columns:27% minmax(0,1fr);gap:0 12px}.b-refs{gap:6px 12px}}
+@media print{.b-nav,.b-foot{display:none}.b-grid{grid-template-columns:1fr 1fr}.b-item,.b-entry{break-inside:avoid}.b-art img{height:130px}}
+</style>
+<!-- /books-style -->
+</head>
+<body id="top">
 <header><a class="logo" href="index.html"><svg aria-hidden="true" width="33" height="33" viewBox="0 0 36 36" fill="none"><rect x="1" y="1" width="34" height="34" rx="8" fill="#006a61"/><path d="M6 27C10 26 10 7 15 8S19 23 30 24" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><circle cx="15" cy="8" r="2.7" fill="#d5dc92"/></svg>Kyun-Seop Bae</a>
 <nav aria-label="Main navigation">
+<!-- books-menu -->
+<a href="#books">Books</a>
+<!-- /books-menu -->
 <a href="#software">R packages</a><a href="#papers">Methods papers</a><a href="citations/en.html">Citations</a>
 <a class="lang" href="ko.html" lang="ko">한국어</a></nav></header>
 <main><section class="hero"><div>
@@ -60,6 +110,68 @@ footer{border-top:1px solid var(--light);padding:26px 0 46px;font-size:14px}
 <section id="software" class="section"><div><span class="num">01</span><h2>R packages</h2></div><div><article><h3>Noncompartmental analysis and reporting</h3><p>NonCompart calculates pharmacokinetic parameters from concentration–time data. The ncar package turns the results into reports.</p><div class="links"><a href="https://cran.r-project.org/package=NonCompart">NonCompart ↗</a><a href="https://cran.r-project.org/package=ncar">ncar ↗</a><a href="https://doi.org/10.12793/tcp.2018.26.1.10">Related paper</a><a href="citations/en.html#cat=2&amp;pick=R07">NonCompart sources</a><a href="citations/en.html#cat=2&amp;pick=R05">ncar sources</a></div></article><article><h3>Linear models and Type III sums of squares</h3><p>I developed sasLM to fit linear models in R and compare Type III sums of squares with SAS results for unbalanced data.</p><div class="links"><a href="https://cran.r-project.org/package=sasLM">sasLM ↗</a><a href="https://doi.org/10.12793/tcp.2020.28.e9">Related paper</a><a href="citations/en.html#cat=2&amp;pick=R11">sasLM sources</a></div></article><article><h3>Bioequivalence</h3><p>The BE package supports the analysis of pharmacokinetic data from bioequivalence studies.</p><div class="links"><a href="https://cran.r-project.org/package=BE">BE ↗</a><a href="https://doi.org/10.12793/tcp.2020.28.e20">Related paper</a><a href="citations/en.html#cat=2&amp;pick=R01">BE sources</a></div></article></div></section>
 <section id="papers" class="section"><div><span class="num">02</span><h2>Selected methods papers</h2></div><div><div class="paper"><span>2023</span><a href="https://doi.org/10.12793/tcp.2023.31.e8">Likelihood interval for nonlinear regression</a></div><div class="paper"><span>2022</span><a href="https://doi.org/10.12793/tcp.2022.30.e16">Implementation of Miettinen-Nurminen score method with or without stratification in R</a></div><div class="paper"><span>2019</span><a href="https://doi.org/10.12793/tcp.2019.27.2.43">Analytical solution of linear multi-compartment models with non-zero initial condition and its implementation with R</a></div><div class="paper"><span>2016</span><a href="https://doi.org/10.12793/tcp.2016.24.4.161">R-based reproduction of the estimation process hidden behind NONMEM® Part 2: First-order conditional estimation</a></div><div class="paper"><span>2015</span><a href="https://doi.org/10.12793/tcp.2015.23.1.1">R-based reproduction of the estimation process hidden behind NONMEM® Part 1: first-order approximation method</a></div><div class="paper"><span>2012</span><a href="https://doi.org/10.4196/kjpp.2012.16.2.97">Standard Error of Empirical Bayes Estimate in NONMEM® VI</a></div>
 <div class="links" style="margin-top:24px"><a href="citations/en.html#cat=1">Browse citations to methods papers →</a></div></div></section>
+<!-- book-list -->
+<section class="books" id="books" aria-labelledby="book-header">
+<div class="b-top"><div><span class="num">03</span><h2 id="book-header">Books and translations</h2></div>
+<div class="b-nav"><a href="#statistics">Statistics</a><a href="#translation">Translation</a><a href="#open-books">Open materials</a><a href="books/catalog.csv">Catalog CSV ↓</a></div></div>
+<div class="b-intro"><h3>Scientific computing and clinical pharmacology with R</h3><p class="b-label">ACCT · 2026</p></div>
+<div class="b-grid">
+<div class="b-item" id="book-SciCompR">
+<a class="b-art" href="https://m.yes24.com/goods/detail/200725088" aria-label="Scientific Computation with R · Korean edition"><img src="books/SciCompR-ko.jpg" width="1400" height="2000" loading="lazy" alt=""></a>
+<h3>Scientific Computation with R</h3>
+<p class="b-note">Minkyu Kim, Jina Lim and Kyun-Seop Bae</p>
+<p class="b-copy">How much does rounding change an answer? R examples explore numerical error in differentiation, integration, linear systems and optimization.</p>
+<div class="b-refs"><a href="https://m.yes24.com/goods/detail/200725088">Korean edition</a><a href="https://github.com/AMC-CPT/SciCompR">Code ↗</a></div>
+<details class="b-index"><summary>Print ISBN</summary>Korean · <span class="b-isbn">ISBN 9791122258738</span><br><span lang="ko">과학 계산 with R</span></details></div>
+<div class="b-item" id="book-CTDA">
+<a class="b-art" href="https://www.lulu.com/shop/kyun-seop-bae/scientific-inference-in-clinical-trials-with-r/paperback/product-yv6pgg5.html" aria-label="Scientific Inference in Clinical Trials with R · English edition"><img src="books/CTDA-en.jpg" width="1600" height="2560" loading="lazy" alt=""></a>
+<h3>Scientific Inference in Clinical Trials with R</h3>
+<p class="b-note">Kyun-Seop Bae</p>
+<p class="b-copy">Compare frequentist, likelihood and Bayesian inferences from the same trial data, then apply them to sample size decisions and protocol review.</p>
+<div class="b-refs"><a href="https://www.lulu.com/shop/kyun-seop-bae/scientific-inference-in-clinical-trials-with-r/paperback/product-yv6pgg5.html">English edition</a><a href="https://m.yes24.com/goods/detail/199841295">Korean edition</a><a href="https://github.com/AMC-CPT/CTDA">Code ↗</a></div>
+<details class="b-index"><summary>Print ISBN</summary>English · <span class="b-isbn">ISBN 9791122258776</span><br>Korean · <span class="b-isbn">ISBN 9791122241266</span><br><span lang="ko">임상시험에서의 과학적 추론 with R</span></details></div>
+<div class="b-item" id="book-PKwR">
+<a class="b-art" href="https://www.lulu.com/shop/kyun-seop-bae/pharmacokinetics-with-r/paperback/product-84825q7.html" aria-label="Pharmacokinetics with R · English edition"><img src="books/PKwR-en.jpg" width="1600" height="2560" loading="lazy" alt=""></a>
+<h3>Pharmacokinetics with R</h3>
+<p class="b-note">Kyun-Seop Bae</p>
+<p class="b-copy">What happens to drug concentrations when the dose or dosing interval changes? Build R functions to examine repeated dosing and nonlinear kinetics.</p>
+<div class="b-refs"><a href="https://www.lulu.com/shop/kyun-seop-bae/pharmacokinetics-with-r/paperback/product-84825q7.html">English edition</a><a href="https://m.yes24.com/goods/detail/199841302">Korean edition</a><a href="https://github.com/AMC-CPT/PKwR">Code ↗</a></div>
+<details class="b-index"><summary>Print ISBN</summary>English · <span class="b-isbn">ISBN 9791122258783</span><br>Korean · <span class="b-isbn">ISBN 9791122241273</span><br><span lang="ko">약동학 with R</span></details></div>
+<div class="b-item" id="book-PMx">
+<a class="b-art" href="https://www.lulu.com/shop/kyun-seop-bae/pharmacometrics-with-nonmem-and-r/paperback/product-e7v9ddm.html" aria-label="Pharmacometrics with NONMEM and R · English edition"><img src="books/PMx-en.jpg" width="1600" height="2560" loading="lazy" alt=""></a>
+<h3>Pharmacometrics with NONMEM and R</h3>
+<p class="b-note">Kyun-Seop Bae</p>
+<p class="b-copy">Follow a population analysis from source data through model selection. Interpret simulations and review the evidence from a regulatory perspective.</p>
+<div class="b-refs"><a href="https://www.lulu.com/shop/kyun-seop-bae/pharmacometrics-with-nonmem-and-r/paperback/product-e7v9ddm.html">English edition</a><a href="https://m.yes24.com/goods/detail/199841288">Korean edition</a><a href="https://github.com/AMC-CPT/PMx">Code ↗</a></div>
+<details class="b-index"><summary>Print ISBN</summary>English · <span class="b-isbn">ISBN 9791122258790</span><br>Korean · <span class="b-isbn">ISBN 9791122241280</span><br><span lang="ko">계량약리학 with NONMEM and R</span></details></div>
+</div>
+<div class="b-line" id="statistics"><div><h3>Statistics and data analysis</h3><p class="b-label">Published in Korean</p></div><div>
+<div class="b-entry" id="book-MDA"><h4><a href="https://www.yes24.com/product/goods/195440759">Multivariate Data Analysis Using R ↗</a></h4><p class="b-note">2026 · <span lang="ko">R을 이용한 다변량 자료분석</span> · Heungsun Park and Kyun-Seop Bae · Free Academy · <span class="b-isbn">ISBN 9791158088767</span></p><p class="b-copy">Work through Hotelling’s T² and multivariate analysis of variance, then explore patterns among variables with principal components and factor analysis.</p></div>
+<div class="b-entry" id="book-DAwR"><h4><a href="https://m.yes24.com/goods/detail/122851561">Data Analysis with R ↗</a></h4><p class="b-note">2023 · <span lang="ko">R을 이용한 데이터 분석</span> · Kyun-Seop Bae · Hakjisa Medical · <span class="b-isbn">ISBN 9791192867724</span></p><p class="b-copy">Move from comparing two groups to fitting regression, survival and mixed-effects models, following the calculations in R.</p></div>
+<div class="b-entry" id="book-DOE"><h4><a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=320154654">Design of Experiments and Analysis of Variance Using R ↗</a></h4><p class="b-note">2023 · <span lang="ko">R을 이용한 실험계획과 분산분석</span> · Heungsun Park and Kyun-Seop Bae · Free Academy · <span class="b-isbn">ISBN 9791158084899</span></p><p class="b-copy">Plan an experiment to compare treatment effects and fit an analysis of variance in R that reflects the design.</p></div>
+</div></div>
+<div class="b-line" id="translation"><div><h3>Translation</h3><p class="b-label">Contributing translator · Korean edition</p></div><div>
+<div class="b-entry" id="book-APKD"><h4><a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=14691389">Applied Pharmacokinetics and Pharmacodynamics ↗</a></h4><p class="b-note">2007 · <span lang="ko">임상약동학·약력학</span> · Shinil Books · <span class="b-isbn">ISBN 9788957021408</span></p><p class="b-copy">Korean translation of a text on the relationship between drug concentrations and response, with applications to therapeutic drug monitoring.</p></div>
+</div></div>
+<div class="b-line" id="open-books"><div><h3>Open teaching materials</h3><p class="b-label">Free to read in Korean on AsanCPT</p></div><div>
+<div class="b-entry" id="book-nca"><h4><a href="https://asancpt.github.io/book-ncar/">Noncompartmental Analysis and Bioequivalence Assessment with R ↗</a></h4><p class="b-note">2020 · <span lang="ko">R을 사용한 비구획분석과 생물학적동등성 평가</span> · Kyun-Seop Bae, Sungpil Han, Seok-Kyu Yoon, Yong-Soon Cho and Hyungsub Kim</p><p class="b-copy">Calculate pharmacokinetic parameters from trial data and assess bioequivalence.</p></div>
+<div class="b-entry" id="book-nmw"><h4><a href="https://asancpt.github.io/nmw-nonmem/">Nonlinear Mixed-Effects Modeling with the nmw R Package ↗</a></h4><p class="b-note">2020 · <span lang="ko">nmw: R패키지를 통해 이해하는 비선형 혼합효과 모델링</span> · Sungpil Han and Kyun-Seop Bae</p><p class="b-copy">Explore nonlinear mixed-effects estimation through the functions of the nmw package.</p></div>
+<div class="b-entry" id="book-BE-apps"><h4><a href="https://asancpt.github.io/BE-apps/">Integrating Noncompartmental and Bioequivalence Analyses with EDISON and R Shiny ↗</a></h4><p class="b-note">2020 · <span lang="ko">EDISON 사이언스 앱, R 샤이니 앱을 사용한 비구획분석과 생물학적동등성 분석의 통합</span> · Sungpil Han, Seok-Kyu Yoon, Yong-Soon Cho, Hyungsub Kim and Kyun-Seop Bae</p><p class="b-copy">Connect noncompartmental analysis to bioequivalence testing in EDISON and Shiny.</p></div>
+<div class="b-entry" id="book-Rprogramming"><h4><a href="https://asancpt.github.io/Rprogramming/">R Programming: Lecture Notes ↗</a></h4><p class="b-note">2017 · Kyun-Seop Bae and Sungpil Han</p><p class="b-copy">Learn R syntax, data import and export, graphics and functions.</p></div>
+</div></div>
+<div class="b-foot"><a href="ko.html#books">한국어 도서 목록</a><a href="#top">Back to top ↑</a></div></section>
+<!-- /book-list -->
 </main>
 <footer><div class="foot"><p>Related sites</p><div class="links"><a href="http://pmx.amc.seoul.kr/">pmx.amc.seoul.kr ↗</a><a href="http://r.acr.kr/">r.acr.kr ↗</a><a href="http://www.acr.kr/">www.acr.kr ↗</a></div></div></footer>
+<!-- book-language -->
+<script>
+function syncSection(){
+  const link=document.querySelector('.lang');
+  const part=location.hash;
+  link.hash=part && document.getElementById(part.slice(1)) ? part : '';
+}
+window.addEventListener('hashchange',syncSection);
+syncSection();
+</script>
+<!-- /book-language -->
 </body></html>
