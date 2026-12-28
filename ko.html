@@ -106,6 +106,12 @@ footer{border-top:1px solid var(--light);padding:26px 0 46px;font-size:14px}
 @media(max-width:540px){.b-index[id]{scroll-margin-top:min(260px,35vh)}.b-item .b-art{grid-row:1/5}.b-item .b-index{grid-column:1/-1}.b-index summary{margin-left:calc(30% + 14px)}.b-index[open] summary{margin-left:0}.b-format li{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:0 8px}.b-format li a{font-size:13px}.b-format .b-isbn{font-size:12px}}
 @media(max-width:389px){.b-index summary{margin-left:calc(27% + 12px)}}
 
+.b-stores{display:flex;flex-wrap:wrap;gap:7px 22px;align-items:baseline;margin-top:10px}
+.b-stores>span{display:inline-flex;flex-wrap:wrap;gap:3px 10px;align-items:baseline}
+.b-stores a{font-size:14px;font-weight:600;text-decoration:none}
+.b-stores .b-isbn{color:var(--muted);font-size:13px}
+.b-refs{column-gap:12px}
+@media(max-width:540px){.b-stores>span{width:100%;justify-content:space-between}.b-stores a{font-size:13px}.b-stores .b-isbn{font-size:12px}}
 </style>
 <!-- /books-style -->
 </head>
@@ -132,32 +138,33 @@ footer{border-top:1px solid var(--light);padding:26px 0 46px;font-size:14px}
 <div class="b-top"><div><span class="num">03</span><h2 id="book-header">저서와 번역서</h2></div>
 <div class="b-nav"><a href="#statistics">통계학</a><a href="#translation">공동 번역</a><a href="#open-books">온라인 교재</a><a href="books/catalog.csv">도서 목록 CSV ↓</a></div></div>
 <div class="b-intro"><h3>R로 배우는 과학 계산과 임상약리학</h3><p class="b-label">에이씨씨티 · 2026</p></div>
+<p class="b-label">한국어판은 교보문고에서, 영문 전자책은 Amazon Kindle에서, 영문 종이책과 양장본은 Lulu에서 확인할 수 있습니다.</p>
 <div class="b-grid">
 <div class="b-item" id="book-SciCompR">
-<a class="b-art" href="https://m.yes24.com/goods/detail/200725088" aria-label="과학 계산 with R · 한국어판"><img src="books/SciCompR-ko.jpg" width="1400" height="2000" loading="lazy" alt=""></a>
+<a class="b-art" href="https://product.kyobobook.co.kr/detail/S000222034383" aria-label="과학 계산 with R · 한국어판"><img src="books/SciCompR-ko.jpg" width="1400" height="2000" loading="lazy" alt=""></a>
 <h3>과학 계산 with R</h3>
 <p class="b-note"><span class="b-volume">1권</span> 김민규 · 임진아 · 배균섭</p>
 <p class="b-copy">같은 식을 다르게 계산하면 오차는 얼마나 달라질까? R로 미분, 적분, 연립방정식과 최적화 문제를 풀면서 수치 오차를 확인합니다.</p>
-<div class="b-refs"><a href="https://m.yes24.com/goods/detail/200725088">한국어판</a><a href="https://github.com/AMC-CPT/SciCompR">예제 코드 ↗</a></div>
+<div class="b-refs"><a href="https://product.kyobobook.co.kr/detail/S000222034383">교보문고</a><a href="https://github.com/AMC-CPT/SciCompR">예제 코드 ↗</a></div>
 <details class="b-index" id="editions-SciCompR"><summary>판본별 서점과 ISBN</summary>
 <div class="b-format"><strong>한국어판</strong>
 <ul>
-<li><a href="https://acct.upaper.kr/content/1231125">전자책 PDF · 유페이퍼 ↗</a> <span class="b-isbn">ISBN 9791122258721</span></li>
-<li><a href="https://bookk.co.kr/bookStore/6aebefdb9bb0a9dca3af5595">종이책 · 부크크 ↗</a> <span class="b-isbn">ISBN 9791122258738</span></li>
+<li><a href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013940721">전자책 PDF · 교보문고 ↗</a> <span class="b-isbn">ISBN 9791122258721</span></li>
+<li><a href="https://product.kyobobook.co.kr/detail/S000222034383">종이책 · 교보문고 ↗</a> <span class="b-isbn">ISBN 9791122258738</span></li>
 <li><a href="https://product.kyobobook.co.kr/detail/S000221982676">양장본 · 교보문고 ↗</a> <span class="b-isbn">ISBN 9791122295504</span></li>
 </ul></div>
 </details></div>
 <div class="b-item" id="book-CTDA">
-<a class="b-art" href="https://m.yes24.com/goods/detail/199841295" aria-label="임상시험에서의 과학적 추론 with R · 한국어판"><img src="books/CTDA-ko.jpg" width="1400" height="2000" loading="lazy" alt=""></a>
+<a class="b-art" href="https://product.kyobobook.co.kr/detail/S000222034370" aria-label="임상시험에서의 과학적 추론 with R · 한국어판"><img src="books/CTDA-ko.jpg" width="1400" height="2000" loading="lazy" alt=""></a>
 <h3>임상시험에서의 과학적 추론 with R</h3>
 <p class="b-note"><span class="b-volume">2권</span> 배균섭</p>
 <p class="b-copy">같은 임상시험 자료를 빈도주의, 가능도, 베이즈 방법으로 분석해 결론을 비교합니다. 표본 수 산출부터 연구계획서의 통계 검토까지 다룹니다.</p>
-<div class="b-refs"><a href="https://m.yes24.com/goods/detail/199841295">한국어판</a><a href="https://www.lulu.com/shop/kyun-seop-bae/scientific-inference-in-clinical-trials-with-r/paperback/product-yv6pgg5.html">영문판</a><a href="https://github.com/AMC-CPT/CTDA">예제 코드 ↗</a></div>
+<div class="b-refs"><a href="https://product.kyobobook.co.kr/detail/S000222034370">교보문고</a><a href="https://www.amazon.com/dp/B0HCKL3PTZ">Kindle</a><a href="https://www.lulu.com/shop/kyun-seop-bae/scientific-inference-in-clinical-trials-with-r/paperback/product-yv6pgg5.html">Lulu</a><a href="https://github.com/AMC-CPT/CTDA">예제 코드 ↗</a></div>
 <details class="b-index" id="editions-CTDA"><summary>판본별 서점과 ISBN</summary>
 <div class="b-format"><strong>한국어판</strong>
 <ul>
-<li><a href="https://acct.upaper.kr/content/1227263">전자책 PDF · 유페이퍼 ↗</a> <span class="b-isbn">ISBN 9791122241235</span></li>
-<li><a href="https://bookk.co.kr/bookStore/6ae06cf0d1c84bc1ef4d5e2b">종이책 · 부크크 ↗</a> <span class="b-isbn">ISBN 9791122241266</span></li>
+<li><a href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013769561">전자책 PDF · 교보문고 ↗</a> <span class="b-isbn">ISBN 9791122241235</span></li>
+<li><a href="https://product.kyobobook.co.kr/detail/S000222034370">종이책 · 교보문고 ↗</a> <span class="b-isbn">ISBN 9791122241266</span></li>
 <li><a href="https://product.kyobobook.co.kr/detail/S000221982675">양장본 · 교보문고 ↗</a> <span class="b-isbn">ISBN 9791122295511</span></li>
 </ul></div>
 <div class="b-format"><strong>영문판</strong>
@@ -168,16 +175,16 @@ footer{border-top:1px solid var(--light);padding:26px 0 46px;font-size:14px}
 </ul></div>
 </details></div>
 <div class="b-item" id="book-PKwR">
-<a class="b-art" href="https://m.yes24.com/goods/detail/199841302" aria-label="약동학 with R · 한국어판"><img src="books/PKwR-ko.jpg" width="1400" height="2000" loading="lazy" alt=""></a>
+<a class="b-art" href="https://product.kyobobook.co.kr/detail/S000222034368" aria-label="약동학 with R · 한국어판"><img src="books/PKwR-ko.jpg" width="1400" height="2000" loading="lazy" alt=""></a>
 <h3>약동학 with R</h3>
 <p class="b-note"><span class="b-volume">3권</span> 배균섭</p>
 <p class="b-copy">투여량과 투여 간격을 바꾸면 혈중 농도는 어떻게 달라질까? 약동학 식을 R 함수로 옮겨 반복 투여와 비선형 약동학을 살펴봅니다.</p>
-<div class="b-refs"><a href="https://m.yes24.com/goods/detail/199841302">한국어판</a><a href="https://www.lulu.com/shop/kyun-seop-bae/pharmacokinetics-with-r/paperback/product-84825q7.html">영문판</a><a href="https://github.com/AMC-CPT/PKwR">예제 코드 ↗</a></div>
+<div class="b-refs"><a href="https://product.kyobobook.co.kr/detail/S000222034368">교보문고</a><a href="https://www.amazon.com/dp/B0H287F3C4">Kindle</a><a href="https://www.lulu.com/shop/kyun-seop-bae/pharmacokinetics-with-r/paperback/product-84825q7.html">Lulu</a><a href="https://github.com/AMC-CPT/PKwR">예제 코드 ↗</a></div>
 <details class="b-index" id="editions-PKwR"><summary>판본별 서점과 ISBN</summary>
 <div class="b-format"><strong>한국어판</strong>
 <ul>
-<li><a href="https://acct.upaper.kr/content/1227314">전자책 PDF · 유페이퍼 ↗</a> <span class="b-isbn">ISBN 9791122241242</span></li>
-<li><a href="https://bookk.co.kr/bookStore/6ae06dbb82752d7f91e2ded7">종이책 · 부크크 ↗</a> <span class="b-isbn">ISBN 9791122241273</span></li>
+<li><a href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013769564">전자책 PDF · 교보문고 ↗</a> <span class="b-isbn">ISBN 9791122241242</span></li>
+<li><a href="https://product.kyobobook.co.kr/detail/S000222034368">종이책 · 교보문고 ↗</a> <span class="b-isbn">ISBN 9791122241273</span></li>
 <li><a href="https://product.kyobobook.co.kr/detail/S000221982674">양장본 · 교보문고 ↗</a> <span class="b-isbn">ISBN 9791122295528</span></li>
 </ul></div>
 <div class="b-format"><strong>영문판</strong>
@@ -188,16 +195,16 @@ footer{border-top:1px solid var(--light);padding:26px 0 46px;font-size:14px}
 </ul></div>
 </details></div>
 <div class="b-item" id="book-PMx">
-<a class="b-art" href="https://m.yes24.com/goods/detail/199841288" aria-label="계량약리학 with NONMEM and R · 한국어판"><img src="books/PMx-ko.jpg" width="1400" height="2000" loading="lazy" alt=""></a>
+<a class="b-art" href="https://product.kyobobook.co.kr/detail/S000222034371" aria-label="계량약리학 with NONMEM and R · 한국어판"><img src="books/PMx-ko.jpg" width="1400" height="2000" loading="lazy" alt=""></a>
 <h3>계량약리학 with NONMEM and R</h3>
 <p class="b-note"><span class="b-volume">4권</span> 배균섭</p>
 <p class="b-copy">원자료에서 집단 약동학 모형을 구축하고 후보 모형을 비교합니다. 모의실험 결과를 해석하고 규제기관의 관점에서 분석을 검토합니다.</p>
-<div class="b-refs"><a href="https://m.yes24.com/goods/detail/199841288">한국어판</a><a href="https://www.lulu.com/shop/kyun-seop-bae/pharmacometrics-with-nonmem-and-r/paperback/product-e7v9ddm.html">영문판</a><a href="https://github.com/AMC-CPT/PMx">예제 코드 ↗</a></div>
+<div class="b-refs"><a href="https://product.kyobobook.co.kr/detail/S000222034371">교보문고</a><a href="https://www.amazon.com/dp/B0HR3DDCTQ">Kindle</a><a href="https://www.lulu.com/shop/kyun-seop-bae/pharmacometrics-with-nonmem-and-r/paperback/product-e7v9ddm.html">Lulu</a><a href="https://github.com/AMC-CPT/PMx">예제 코드 ↗</a></div>
 <details class="b-index" id="editions-PMx"><summary>판본별 서점과 ISBN</summary>
 <div class="b-format"><strong>한국어판</strong>
 <ul>
 <li><a href="https://acct.upaper.kr/content/1227387">전자책 PDF · 유페이퍼 ↗</a> <span class="b-isbn">ISBN 9791122241259</span></li>
-<li><a href="https://bookk.co.kr/bookStore/6ae06e0b0f224321fe904bac">종이책 · 부크크 ↗</a> <span class="b-isbn">ISBN 9791122241280</span></li>
+<li><a href="https://product.kyobobook.co.kr/detail/S000222034371">종이책 · 교보문고 ↗</a> <span class="b-isbn">ISBN 9791122241280</span></li>
 <li><a href="https://product.kyobobook.co.kr/detail/S000221982672">양장본 · 교보문고 ↗</a> <span class="b-isbn">ISBN 9791122295535</span></li>
 </ul></div>
 <div class="b-format"><strong>영문판</strong>
@@ -209,12 +216,12 @@ footer{border-top:1px solid var(--light);padding:26px 0 46px;font-size:14px}
 </details></div>
 </div>
 <div class="b-line" id="statistics"><div><h3>통계학과 자료 분석</h3><p class="b-label">한국어 단행본</p></div><div>
-<div class="b-entry" id="book-MDA"><h4><a href="https://www.yes24.com/product/goods/195440759">R을 이용한 다변량 자료분석 ↗</a></h4><p class="b-note">2026 · 박흥선 · 배균섭 · 자유아카데미 · <span class="b-isbn">ISBN 9791158088767</span></p><p class="b-copy">여러 변수를 함께 비교하는 호텔링의 T² 검정과 다변량 분산분석, 변수의 구조를 찾아내는 주성분분석과 요인분석을 R로 실습합니다.</p></div>
-<div class="b-entry" id="book-DAwR"><h4><a href="https://m.yes24.com/goods/detail/122851561">R을 이용한 데이터 분석 ↗</a></h4><p class="b-note">2023 · 배균섭 · 학지사메디컬 · <span class="b-isbn">ISBN 9791192867724</span></p><p class="b-copy">두 집단의 비교에서 시작해 회귀분석, 생존분석, 혼합효과모형까지 자료 분석의 주요 계산을 R로 따라갑니다.</p></div>
-<div class="b-entry" id="book-DOE"><h4><a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=320154654">R을 이용한 실험계획과 분산분석 ↗</a></h4><p class="b-note">2023 · 박흥선 · 배균섭 · 자유아카데미 · <span class="b-isbn">ISBN 9791158084899</span></p><p class="b-copy">실험 조건을 어떻게 배치해야 처리 효과를 비교할 수 있을지 살펴보고, 설계에 맞는 분산분석을 R로 수행합니다.</p></div>
+<div class="b-entry" id="book-MDA"><h4><a href="https://product.kyobobook.co.kr/detail/S000221048421">R을 이용한 다변량 자료분석 ↗</a></h4><p class="b-note">2026 · 박흥선 · 배균섭 · 자유아카데미</p><p class="b-copy">여러 변수를 함께 비교하는 호텔링의 T² 검정과 다변량 분산분석, 변수의 구조를 찾아내는 주성분분석과 요인분석을 R로 실습합니다.</p><div class="b-stores"><span><a href="https://product.kyobobook.co.kr/detail/S000221048421">종이책 · 교보문고 ↗</a> <span class="b-isbn">ISBN 9791158088767</span></span><span><a href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013551893">전자책 PDF · 교보문고 ↗</a> <span class="b-isbn">ISBN 9791158088897</span></span></div></div>
+<div class="b-entry" id="book-DAwR"><h4><a href="https://product.kyobobook.co.kr/detail/S000209746091">R을 이용한 데이터 분석 ↗</a></h4><p class="b-note">2023 · 배균섭 · 학지사메디컬</p><p class="b-copy">두 집단의 비교에서 시작해 회귀분석, 생존분석, 혼합효과모형까지 자료 분석의 주요 계산을 R로 따라갑니다.</p><div class="b-stores"><span><a href="https://product.kyobobook.co.kr/detail/S000209746091">종이책 · 교보문고 ↗</a> <span class="b-isbn">ISBN 9791192867724</span></span></div></div>
+<div class="b-entry" id="book-DOE"><h4><a href="https://product.kyobobook.co.kr/detail/S000202989522">R을 이용한 실험계획과 분산분석 ↗</a></h4><p class="b-note">2023 · 박흥선 · 배균섭 · 자유아카데미</p><p class="b-copy">실험 조건을 어떻게 배치해야 처리 효과를 비교할 수 있을지 살펴보고, 설계에 맞는 분산분석을 R로 수행합니다.</p><div class="b-stores"><span><a href="https://product.kyobobook.co.kr/detail/S000202989522">종이책 · 교보문고 ↗</a> <span class="b-isbn">ISBN 9791158084899</span></span><span><a href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000005314360">전자책 PDF · 교보문고 ↗</a> <span class="b-isbn">ISBN 9791158085131</span></span></div></div>
 </div></div>
 <div class="b-line" id="translation"><div><h3>공동 번역</h3><p class="b-label">한국어 번역에 참여한 책</p></div><div>
-<div class="b-entry" id="book-APKD"><h4><a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=14691389">임상약동학·약력학 ↗</a></h4><p class="b-note">2007 · 신일북스 · <span class="b-isbn">ISBN 9788957021408</span></p><p class="b-copy">약물 농도와 약효의 관계를 바탕으로 치료적 약물 모니터링의 원리를 설명하는 책의 한국어판입니다.</p></div>
+<div class="b-entry" id="book-APKD"><h4><a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=14691389">임상약동학·약력학 ↗</a></h4><p class="b-note">2007 · 신일북스 · 알라딘 · <span class="b-isbn">ISBN 9788957021408</span></p><p class="b-copy">약물 농도와 약효의 관계를 바탕으로 치료적 약물 모니터링의 원리를 설명하는 책의 한국어판입니다.</p></div>
 </div></div>
 <div class="b-line" id="open-books"><div><h3>온라인 교재와 강의자료</h3><p class="b-label">AsanCPT에서 무료로 읽기</p></div><div>
 <div class="b-entry" id="book-nca"><h4><a href="https://asancpt.github.io/book-ncar/">R을 사용한 비구획분석과 생물학적동등성 평가 ↗</a></h4><p class="b-note">2020 · 배균섭 · 한성필 · 윤석규 · 조용순 · 김형섭</p><p class="b-copy">임상시험의 농도 자료로 약동학 지표를 계산하고 생물학적 동등성을 평가합니다.</p></div>

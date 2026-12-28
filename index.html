@@ -106,6 +106,12 @@ footer{border-top:1px solid var(--light);padding:26px 0 46px;font-size:14px}
 @media(max-width:540px){.b-index[id]{scroll-margin-top:min(260px,35vh)}.b-item .b-art{grid-row:1/5}.b-item .b-index{grid-column:1/-1}.b-index summary{margin-left:calc(30% + 14px)}.b-index[open] summary{margin-left:0}.b-format li{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:0 8px}.b-format li a{font-size:13px}.b-format .b-isbn{font-size:12px}}
 @media(max-width:389px){.b-index summary{margin-left:calc(27% + 12px)}}
 
+.b-stores{display:flex;flex-wrap:wrap;gap:7px 22px;align-items:baseline;margin-top:10px}
+.b-stores>span{display:inline-flex;flex-wrap:wrap;gap:3px 10px;align-items:baseline}
+.b-stores a{font-size:14px;font-weight:600;text-decoration:none}
+.b-stores .b-isbn{color:var(--muted);font-size:13px}
+.b-refs{column-gap:12px}
+@media(max-width:540px){.b-stores>span{width:100%;justify-content:space-between}.b-stores a{font-size:13px}.b-stores .b-isbn{font-size:12px}}
 </style>
 <!-- /books-style -->
 </head>
@@ -132,19 +138,20 @@ footer{border-top:1px solid var(--light);padding:26px 0 46px;font-size:14px}
 <div class="b-top"><div><span class="num">03</span><h2 id="book-header">Books and translations</h2></div>
 <div class="b-nav"><a href="#statistics">Statistics</a><a href="#translation">Translation</a><a href="#open-books">Open materials</a><a href="books/catalog.csv">Catalog CSV ↓</a></div></div>
 <div class="b-intro"><h3>Scientific computing and clinical pharmacology with R</h3><p class="b-label">ACCT · 2026</p></div>
+<p class="b-label">Find Korean editions at Kyobo, English ebooks on Amazon Kindle, and English paperbacks and hardcovers at Lulu.</p>
 <div class="b-grid">
 <div class="b-item" id="book-SciCompR">
-<a class="b-art" href="https://m.yes24.com/goods/detail/200725088" aria-label="Scientific Computation with R · Korean edition"><img src="books/SciCompR-ko.jpg" width="1400" height="2000" loading="lazy" alt=""></a>
+<a class="b-art" href="https://product.kyobobook.co.kr/detail/S000222034383" aria-label="Scientific Computation with R · Korean edition"><img src="books/SciCompR-ko.jpg" width="1400" height="2000" loading="lazy" alt=""></a>
 <h3>Scientific Computation with R</h3>
 <p class="b-note"><span class="b-volume">Vol. 1</span> Minkyu Kim, Jina Lim and Kyun-Seop Bae</p>
 <p class="b-copy">How much does rounding change an answer? R examples explore numerical error in differentiation, integration, linear systems and optimization.</p>
-<div class="b-refs"><a href="https://m.yes24.com/goods/detail/200725088">Korean edition</a><a href="https://github.com/AMC-CPT/SciCompR">Code ↗</a></div>
+<div class="b-refs"><a href="https://product.kyobobook.co.kr/detail/S000222034383">Kyobo</a><a href="https://github.com/AMC-CPT/SciCompR">Code ↗</a></div>
 <details class="b-index" id="editions-SciCompR"><summary>Editions, stores and ISBNs</summary>
 <div class="b-format"><strong>Korean edition</strong>
 <span class="b-original" lang="ko">과학 계산 with R</span>
 <ul>
-<li><a href="https://acct.upaper.kr/content/1231125">PDF ebook · uPaper ↗</a> <span class="b-isbn">ISBN 9791122258721</span></li>
-<li><a href="https://bookk.co.kr/bookStore/6aebefdb9bb0a9dca3af5595">Paperback · BOOKK ↗</a> <span class="b-isbn">ISBN 9791122258738</span></li>
+<li><a href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013940721">PDF ebook · Kyobo ↗</a> <span class="b-isbn">ISBN 9791122258721</span></li>
+<li><a href="https://product.kyobobook.co.kr/detail/S000222034383">Paperback · Kyobo ↗</a> <span class="b-isbn">ISBN 9791122258738</span></li>
 <li><a href="https://product.kyobobook.co.kr/detail/S000221982676">Hardcover · Kyobo ↗</a> <span class="b-isbn">ISBN 9791122295504</span></li>
 </ul></div>
 </details></div>
@@ -153,7 +160,7 @@ footer{border-top:1px solid var(--light);padding:26px 0 46px;font-size:14px}
 <h3>Scientific Inference in Clinical Trials with R</h3>
 <p class="b-note"><span class="b-volume">Vol. 2</span> Kyun-Seop Bae</p>
 <p class="b-copy">Compare frequentist, likelihood and Bayesian inferences from the same trial data, then apply them to sample size decisions and protocol review.</p>
-<div class="b-refs"><a href="https://www.lulu.com/shop/kyun-seop-bae/scientific-inference-in-clinical-trials-with-r/paperback/product-yv6pgg5.html">English edition</a><a href="https://m.yes24.com/goods/detail/199841295">Korean edition</a><a href="https://github.com/AMC-CPT/CTDA">Code ↗</a></div>
+<div class="b-refs"><a href="https://www.amazon.com/dp/B0HCKL3PTZ">Kindle</a><a href="https://www.lulu.com/shop/kyun-seop-bae/scientific-inference-in-clinical-trials-with-r/paperback/product-yv6pgg5.html">Lulu</a><a href="https://product.kyobobook.co.kr/detail/S000222034370">Kyobo</a><a href="https://github.com/AMC-CPT/CTDA">Code ↗</a></div>
 <details class="b-index" id="editions-CTDA"><summary>Editions, stores and ISBNs</summary>
 <div class="b-format"><strong>English edition</strong>
 <ul>
@@ -164,8 +171,8 @@ footer{border-top:1px solid var(--light);padding:26px 0 46px;font-size:14px}
 <div class="b-format"><strong>Korean edition</strong>
 <span class="b-original" lang="ko">임상시험에서의 과학적 추론 with R</span>
 <ul>
-<li><a href="https://acct.upaper.kr/content/1227263">PDF ebook · uPaper ↗</a> <span class="b-isbn">ISBN 9791122241235</span></li>
-<li><a href="https://bookk.co.kr/bookStore/6ae06cf0d1c84bc1ef4d5e2b">Paperback · BOOKK ↗</a> <span class="b-isbn">ISBN 9791122241266</span></li>
+<li><a href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013769561">PDF ebook · Kyobo ↗</a> <span class="b-isbn">ISBN 9791122241235</span></li>
+<li><a href="https://product.kyobobook.co.kr/detail/S000222034370">Paperback · Kyobo ↗</a> <span class="b-isbn">ISBN 9791122241266</span></li>
 <li><a href="https://product.kyobobook.co.kr/detail/S000221982675">Hardcover · Kyobo ↗</a> <span class="b-isbn">ISBN 9791122295511</span></li>
 </ul></div>
 </details></div>
@@ -174,7 +181,7 @@ footer{border-top:1px solid var(--light);padding:26px 0 46px;font-size:14px}
 <h3>Pharmacokinetics with R</h3>
 <p class="b-note"><span class="b-volume">Vol. 3</span> Kyun-Seop Bae</p>
 <p class="b-copy">What happens to drug concentrations when the dose or dosing interval changes? Build R functions to examine repeated dosing and nonlinear kinetics.</p>
-<div class="b-refs"><a href="https://www.lulu.com/shop/kyun-seop-bae/pharmacokinetics-with-r/paperback/product-84825q7.html">English edition</a><a href="https://m.yes24.com/goods/detail/199841302">Korean edition</a><a href="https://github.com/AMC-CPT/PKwR">Code ↗</a></div>
+<div class="b-refs"><a href="https://www.amazon.com/dp/B0H287F3C4">Kindle</a><a href="https://www.lulu.com/shop/kyun-seop-bae/pharmacokinetics-with-r/paperback/product-84825q7.html">Lulu</a><a href="https://product.kyobobook.co.kr/detail/S000222034368">Kyobo</a><a href="https://github.com/AMC-CPT/PKwR">Code ↗</a></div>
 <details class="b-index" id="editions-PKwR"><summary>Editions, stores and ISBNs</summary>
 <div class="b-format"><strong>English edition</strong>
 <ul>
@@ -185,8 +192,8 @@ footer{border-top:1px solid var(--light);padding:26px 0 46px;font-size:14px}
 <div class="b-format"><strong>Korean edition</strong>
 <span class="b-original" lang="ko">약동학 with R</span>
 <ul>
-<li><a href="https://acct.upaper.kr/content/1227314">PDF ebook · uPaper ↗</a> <span class="b-isbn">ISBN 9791122241242</span></li>
-<li><a href="https://bookk.co.kr/bookStore/6ae06dbb82752d7f91e2ded7">Paperback · BOOKK ↗</a> <span class="b-isbn">ISBN 9791122241273</span></li>
+<li><a href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013769564">PDF ebook · Kyobo ↗</a> <span class="b-isbn">ISBN 9791122241242</span></li>
+<li><a href="https://product.kyobobook.co.kr/detail/S000222034368">Paperback · Kyobo ↗</a> <span class="b-isbn">ISBN 9791122241273</span></li>
 <li><a href="https://product.kyobobook.co.kr/detail/S000221982674">Hardcover · Kyobo ↗</a> <span class="b-isbn">ISBN 9791122295528</span></li>
 </ul></div>
 </details></div>
@@ -195,7 +202,7 @@ footer{border-top:1px solid var(--light);padding:26px 0 46px;font-size:14px}
 <h3>Pharmacometrics with NONMEM and R</h3>
 <p class="b-note"><span class="b-volume">Vol. 4</span> Kyun-Seop Bae</p>
 <p class="b-copy">Follow a population analysis from source data through model selection. Interpret simulations and review the evidence from a regulatory perspective.</p>
-<div class="b-refs"><a href="https://www.lulu.com/shop/kyun-seop-bae/pharmacometrics-with-nonmem-and-r/paperback/product-e7v9ddm.html">English edition</a><a href="https://m.yes24.com/goods/detail/199841288">Korean edition</a><a href="https://github.com/AMC-CPT/PMx">Code ↗</a></div>
+<div class="b-refs"><a href="https://www.amazon.com/dp/B0HR3DDCTQ">Kindle</a><a href="https://www.lulu.com/shop/kyun-seop-bae/pharmacometrics-with-nonmem-and-r/paperback/product-e7v9ddm.html">Lulu</a><a href="https://product.kyobobook.co.kr/detail/S000222034371">Kyobo</a><a href="https://github.com/AMC-CPT/PMx">Code ↗</a></div>
 <details class="b-index" id="editions-PMx"><summary>Editions, stores and ISBNs</summary>
 <div class="b-format"><strong>English edition</strong>
 <ul>
@@ -207,18 +214,18 @@ footer{border-top:1px solid var(--light);padding:26px 0 46px;font-size:14px}
 <span class="b-original" lang="ko">계량약리학 with NONMEM and R</span>
 <ul>
 <li><a href="https://acct.upaper.kr/content/1227387">PDF ebook · uPaper ↗</a> <span class="b-isbn">ISBN 9791122241259</span></li>
-<li><a href="https://bookk.co.kr/bookStore/6ae06e0b0f224321fe904bac">Paperback · BOOKK ↗</a> <span class="b-isbn">ISBN 9791122241280</span></li>
+<li><a href="https://product.kyobobook.co.kr/detail/S000222034371">Paperback · Kyobo ↗</a> <span class="b-isbn">ISBN 9791122241280</span></li>
 <li><a href="https://product.kyobobook.co.kr/detail/S000221982672">Hardcover · Kyobo ↗</a> <span class="b-isbn">ISBN 9791122295535</span></li>
 </ul></div>
 </details></div>
 </div>
 <div class="b-line" id="statistics"><div><h3>Statistics and data analysis</h3><p class="b-label">Published in Korean</p></div><div>
-<div class="b-entry" id="book-MDA"><h4><a href="https://www.yes24.com/product/goods/195440759">Multivariate Data Analysis Using R ↗</a></h4><p class="b-note">2026 · <span lang="ko">R을 이용한 다변량 자료분석</span> · Heungsun Park and Kyun-Seop Bae · Free Academy · <span class="b-isbn">ISBN 9791158088767</span></p><p class="b-copy">Work through Hotelling’s T² and multivariate analysis of variance, then explore patterns among variables with principal components and factor analysis.</p></div>
-<div class="b-entry" id="book-DAwR"><h4><a href="https://m.yes24.com/goods/detail/122851561">Data Analysis with R ↗</a></h4><p class="b-note">2023 · <span lang="ko">R을 이용한 데이터 분석</span> · Kyun-Seop Bae · Hakjisa Medical · <span class="b-isbn">ISBN 9791192867724</span></p><p class="b-copy">Move from comparing two groups to fitting regression, survival and mixed-effects models, following the calculations in R.</p></div>
-<div class="b-entry" id="book-DOE"><h4><a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=320154654">Design of Experiments and Analysis of Variance Using R ↗</a></h4><p class="b-note">2023 · <span lang="ko">R을 이용한 실험계획과 분산분석</span> · Heungsun Park and Kyun-Seop Bae · Free Academy · <span class="b-isbn">ISBN 9791158084899</span></p><p class="b-copy">Plan an experiment to compare treatment effects and fit an analysis of variance in R that reflects the design.</p></div>
+<div class="b-entry" id="book-MDA"><h4><a href="https://product.kyobobook.co.kr/detail/S000221048421">Multivariate Data Analysis Using R ↗</a></h4><p class="b-note">2026 · <span lang="ko">R을 이용한 다변량 자료분석</span> · Heungsun Park and Kyun-Seop Bae · Free Academy</p><p class="b-copy">Work through Hotelling’s T² and multivariate analysis of variance, then explore patterns among variables with principal components and factor analysis.</p><div class="b-stores"><span><a href="https://product.kyobobook.co.kr/detail/S000221048421">Print · Kyobo ↗</a> <span class="b-isbn">ISBN 9791158088767</span></span><span><a href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013551893">PDF ebook · Kyobo ↗</a> <span class="b-isbn">ISBN 9791158088897</span></span></div></div>
+<div class="b-entry" id="book-DAwR"><h4><a href="https://product.kyobobook.co.kr/detail/S000209746091">Data Analysis with R ↗</a></h4><p class="b-note">2023 · <span lang="ko">R을 이용한 데이터 분석</span> · Kyun-Seop Bae · Hakjisa Medical</p><p class="b-copy">Move from comparing two groups to fitting regression, survival and mixed-effects models, following the calculations in R.</p><div class="b-stores"><span><a href="https://product.kyobobook.co.kr/detail/S000209746091">Print · Kyobo ↗</a> <span class="b-isbn">ISBN 9791192867724</span></span></div></div>
+<div class="b-entry" id="book-DOE"><h4><a href="https://product.kyobobook.co.kr/detail/S000202989522">Design of Experiments and Analysis of Variance Using R ↗</a></h4><p class="b-note">2023 · <span lang="ko">R을 이용한 실험계획과 분산분석</span> · Heungsun Park and Kyun-Seop Bae · Free Academy</p><p class="b-copy">Plan an experiment to compare treatment effects and fit an analysis of variance in R that reflects the design.</p><div class="b-stores"><span><a href="https://product.kyobobook.co.kr/detail/S000202989522">Print · Kyobo ↗</a> <span class="b-isbn">ISBN 9791158084899</span></span><span><a href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000005314360">PDF ebook · Kyobo ↗</a> <span class="b-isbn">ISBN 9791158085131</span></span></div></div>
 </div></div>
 <div class="b-line" id="translation"><div><h3>Translation</h3><p class="b-label">Contributing translator · Korean edition</p></div><div>
-<div class="b-entry" id="book-APKD"><h4><a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=14691389">Applied Pharmacokinetics and Pharmacodynamics ↗</a></h4><p class="b-note">2007 · <span lang="ko">임상약동학·약력학</span> · Shinil Books · <span class="b-isbn">ISBN 9788957021408</span></p><p class="b-copy">Korean translation of a text on the relationship between drug concentrations and response, with applications to therapeutic drug monitoring.</p></div>
+<div class="b-entry" id="book-APKD"><h4><a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=14691389">Applied Pharmacokinetics and Pharmacodynamics ↗</a></h4><p class="b-note">2007 · <span lang="ko">임상약동학·약력학</span> · Shinil Books · Aladin · <span class="b-isbn">ISBN 9788957021408</span></p><p class="b-copy">Korean translation of a text on the relationship between drug concentrations and response, with applications to therapeutic drug monitoring.</p></div>
 </div></div>
 <div class="b-line" id="open-books"><div><h3>Open teaching materials</h3><p class="b-label">Free to read in Korean on AsanCPT</p></div><div>
 <div class="b-entry" id="book-nca"><h4><a href="https://asancpt.github.io/book-ncar/">Noncompartmental Analysis and Bioequivalence Assessment with R ↗</a></h4><p class="b-note">2020 · <span lang="ko">R을 사용한 비구획분석과 생물학적동등성 평가</span> · Kyun-Seop Bae, Sungpil Han, Seok-Kyu Yoon, Yong-Soon Cho and Hyungsub Kim</p><p class="b-copy">Calculate pharmacokinetic parameters from trial data and assess bioequivalence.</p></div>
